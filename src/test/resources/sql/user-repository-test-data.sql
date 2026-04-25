@@ -1,0 +1,2 @@
+insert into `users` (`id`, `email`, `nickname`, `address`, `certification_code`, `status`, `last_login_at`)
+values (1, 'hcm7402@naver.com', 'hchchc', 'Seoul', 'aaaaaaaa-aaaaa-aaaaa-aaaa-aasdasdasd', 'ACTIVE', 0);
